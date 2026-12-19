@@ -18,12 +18,21 @@ Increasing the number of updates from 15 to 120 reduced the median relative resi
 
 [Five-layer cloth demo](https://zuotian1012.github.io/#nedo) · [Findings](https://github.com/zuotian1012/nedo-research/blob/main/README.en.md) · [Repeated solves](https://github.com/zuotian1012/nedo-research/blob/main/research/reports/resk01/README.md) · [Reproduce the analysis](https://github.com/zuotian1012/nedo-research/blob/main/REPRODUCE.md)
 
+## [Adaptive Jigsaw](https://github.com/zuotian1012/adaptive-jigsaw)
+
+[![Adaptive Jigsaw · Learned visual features and conflict-driven self-correction](adaptive-jigsaw.webp)](https://zuotian1012.github.io/#adaptive-jigsaw)
+
+I built a fixed-orientation jigsaw solver that matches pieces using CNN edge features, color and shape. When neighboring pieces conflict, it revisits the layout and, if needed, extracts the outlines again.
+
+At the halfway training checkpoint, the solver reconstructed **1,446 of 1,500 JigShape puzzles exactly (96.40%)**. That’s 17 more than full search with the same gated CNN.
+
+[Paper](https://github.com/zuotian1012/adaptive-jigsaw/blob/main/docs/adaptive-jigsaw.pdf) · [Results](https://github.com/zuotian1012/adaptive-jigsaw/blob/main/experiments/separated/half/scores.md) · [Correction cases](https://github.com/zuotian1012/adaptive-jigsaw/blob/main/experiments/separated/half/report.md) · [Reproduction guide](https://github.com/zuotian1012/adaptive-jigsaw/blob/main/half-run.md)
+
 ## Selected projects
 
 | Project | What I explored |
 | --- | --- |
 | [**Genesis vs. Newton**](https://github.com/zuotian1012/genesis-vs-newton) | Compared robotics, cloth, fluids and other simulation demos on the same GPU. [Report and videos](https://github.com/zuotian1012/genesis-vs-newton/blob/main/report.md) |
-| [**Adaptive Jigsaw**](https://github.com/zuotian1012/adaptive-jigsaw) | Investigated color and shape matching for fixed-orientation puzzles. [1,500 baseline trials](https://github.com/zuotian1012/adaptive-jigsaw/blob/main/docs/frame500_baseline.md) |
 | [**MMRest**](https://github.com/zuotian1012/MMRest) | Reproduced multimodal sentiment analysis experiments on MOSI and compared model components across three random seeds. |
 | [**Dynamic NeRF**](https://github.com/zuotian1012/pku-cv-finalproj-nerf) | Reconstructed a moving LEGO scene and visualized its learned [deformation field](https://github.com/zuotian1012/pku-cv-finalproj-nerf/blob/main/task4/task4_deformation_heatmap.mp4). |
 | [**Dress-1-to-3**](https://github.com/zuotian1012/dress1to3_repro) | Built a simplified garment draping prototype with manual patterns and PBD/XPBD cloth simulation. |
