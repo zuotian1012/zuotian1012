@@ -10,6 +10,14 @@ How can a simulation add detail to a moving mesh without losing its shape or mot
 
 [PSQ example](https://github.com/zuotian1012/progressive_dynamics/blob/main/examples/psq_demo.py) · [Validation results](https://github.com/zuotian1012/progressive_dynamics/blob/main/release/validation_full.json) · [Build guide](https://github.com/zuotian1012/progressive_dynamics/blob/main/docs/BUILD_RELEASE.md)
 
+## [NeDO in High-Resolution Cloth Simulation](https://github.com/zuotian1012/nedo-research)
+
+I studied how mesh resolution, contact forces and coarse corrections affect the Neural Deformable Optimizer (NeDO) by Zhou et al. I kept the network weights fixed and measured convergence and total time per simulation step.
+
+Increasing the number of updates from 15 to 120 reduced the median relative residual in **15 of 16** cloth states. At step 92 on a 151 × 151 mesh, it rose from **12.99% to 27.04%**.
+
+[Five-layer cloth demo](https://zuotian1012.github.io/#nedo) · [Findings](https://github.com/zuotian1012/nedo-research/blob/main/README.en.md) · [Repeated solves](https://github.com/zuotian1012/nedo-research/blob/main/research/reports/resk01/README.md) · [Reproduce the analysis](https://github.com/zuotian1012/nedo-research/blob/main/REPRODUCE.md)
+
 ## Selected projects
 
 | Project | What I explored |
