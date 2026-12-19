@@ -1,4 +1,4 @@
-[![Zeng Ruotian · 曾若天 · Physics-based simulation and computer graphics](cover.png)](https://zuotian1012.github.io/)
+[![Ruotian Zeng · 曾若天 · Physics-based simulation and computer graphics](cover.png)](https://zuotian1012.github.io/)
 
 I study Artificial Intelligence at **Yuanpei College, Peking University**. I work on physics-based simulation and computer graphics, with a particular interest in how cloth folds, stretches and comes into contact with other surfaces.
 
